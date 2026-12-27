@@ -2,7 +2,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dump": "vpx scripts/dump.ts",
+    "dump": "vpx scripts/dump.ts && vpx scripts/macbook.ts",
     "macbook": "vpx scripts/macbook.ts",
     "check": "vp check",
     "test": "vp test",

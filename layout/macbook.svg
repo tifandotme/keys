@@ -132,5 +132,5 @@
 <rect x="584" y="244" width="48" height="48" rx="7" fill="#eaeef2" stroke="#d0d7de" stroke-width="1"/>
 <text x="608" y="273" font-size="13" fill="#8c959f">option</text>
 <text x="247" y="319" font-size="13" fill="#0969da">Blue: while holding Caps Lock</text>
-<text x="527" y="319" font-size="13" fill="#bc4c00">Orange: swapped, always</text>
+<text x="527" y="319" font-size="13" fill="#bc4c00">Orange: remapped, always</text>
 </svg>
