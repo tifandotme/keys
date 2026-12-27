@@ -9,6 +9,12 @@ Public repo for the keymap of my Corne (VIA firmware) and my typing practice.
 - `layout/remap-cheatsheet.pdf` is a manual Remap export and can lag behind the board.
 - When layer roles change, update the headings in `README.md`.
 
+## Ownership
+
+The repo is the agent's to run: I say what to build, you decide how. Commit and push to `master` without asking.
+
+This repo covers the Corne. The MacBook built-in keyboard is remapped by kanata in my dotfiles (`tifandotme/dotfiles`, `dot_config/kanata/kanata.kbd`); when a shared key such as the arrows changes here, check that file.
+
 <!--VITE PLUS START-->
 
 # Using Vite+, the Unified Toolchain for the Web
