@@ -2,15 +2,13 @@
 
 My Corne keymap (VIA firmware), edited with [Remap](https://remap-keys.app/configure) and practised on [keybr.com](https://keybr.com/).
 
-Grey keys are unassigned, `▽` uses the layer below, and blue text is what a key does when held.
-
 ## MacBook built-in keyboard
 
 ![MacBook keyboard](layout/macbook.svg)
 
 Drawn from [`kanata.kbd`](https://github.com/tifandotme/dotfiles/blob/master/dot_config/kanata/kanata.kbd) in my dotfiles, the only place this layout is defined.
 
-The sections below are the Corne.
+The sections below are the Corne. On it, grey keys are unassigned, `▽` uses the layer below, and blue text is what a key does when held.
 
 ## Layer 0: base
 
