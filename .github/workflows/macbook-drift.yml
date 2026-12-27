@@ -1,0 +1,40 @@
+name: MacBook cheatsheet drift
+
+# The layout is defined in tifandotme/dotfiles, so no push here reveals a stale picture.
+on:
+  schedule:
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: macbook-drift
+  cancel-in-progress: true
+
+jobs:
+  drift:
+    name: Compare with kanata.kbd
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # Installs Node from .node-version and Bun from package.json
+      - uses: voidzero-dev/setup-vp@f73b5bad028718b08aaee25279c97aecd73644b3 # v1.23.2
+        with:
+          run-install: false
+
+      - name: Install dependencies
+        run: vp install --frozen-lockfile
+
+      - name: Fetch the kanata config
+        run: |
+          curl --fail --silent --show-error --create-dirs -o "$HOME/.config/kanata/kanata.kbd" \
+            https://raw.githubusercontent.com/tifandotme/dotfiles/master/dot_config/kanata/kanata.kbd
+
+      - name: Redraw and compare
+        run: |
+          vp run macbook
+          git diff --exit-code --stat layout/macbook.svg
