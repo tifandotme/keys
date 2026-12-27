@@ -4,6 +4,19 @@ My Corne keymap (VIA firmware), edited with [Remap](https://remap-keys.app/confi
 
 Grey keys are unassigned, `▽` uses the layer below, and blue text is what a key does when held.
 
+## MacBook built-in keyboard
+
+![MacBook keyboard](layout/macbook.svg)
+
+- **Tap Caps Lock** for Escape.
+- **Hold Caps Lock** and press H J K L for ← ↓ ↑ →, M for End, `,` for Home.
+- **Hold Caps Lock + Space** to turn real Caps Lock on or off.
+- **Fn and Control are swapped.**
+
+The arrows, End and Home sit on the same letters as the Corne's layer 2.
+
+The sections below are the Corne.
+
 ## Layer 0: base
 
 ![Layer 0](layout/layer-0.svg)

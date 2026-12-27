@@ -13,7 +13,7 @@ Public repo for the keymap of my Corne (VIA firmware) and my typing practice.
 
 The repo is the agent's to run: I say what to build, you decide how. Commit and push to `master` without asking.
 
-This repo covers the Corne. The MacBook built-in keyboard is remapped by kanata in my dotfiles (`tifandotme/dotfiles`, `dot_config/kanata/kanata.kbd`); when a shared key such as the arrows changes here, check that file.
+This repo covers the Corne, plus a cheatsheet of the MacBook built-in keyboard. kanata remaps the latter from my dotfiles (`tifandotme/dotfiles`, `dot_config/kanata/kanata.kbd`). `scripts/macbook.ts` copies that layout by hand: when it changes, edit the script, run `vp run macbook` and update the README bullets. When a shared key such as the arrows changes here, check the kanata file.
 
 <!--VITE PLUS START-->
 
