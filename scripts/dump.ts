@@ -1,8 +1,7 @@
-#!/usr/bin/env bun
-//MISE description="Read the plugged-in Corne (read-only) and rewrite layout/"
+import { writeFileSync } from "node:fs";
 import HID from "node-hid";
-import { label } from "../../src/keycodes";
-import { layerSvg } from "../../src/svg";
+import { label } from "../src/keycodes.ts";
+import { layerSvg } from "../src/svg.ts";
 
 const ROWS = 8;
 const COLUMNS = 6;
@@ -42,10 +41,14 @@ const describe = (code: number) => {
   const { tap, hold } = label(code);
   return `${code.toString(16).padStart(4, "0")} ${hold ? `${tap}/${hold}` : tap}`.trim();
 };
-await Bun.write(
+writeFileSync(
   "layout/keymap.json",
-  JSON.stringify(layers.map((layer) => layer.map((row) => row.map(describe))), null, 2) + "\n",
+  JSON.stringify(
+    layers.map((layer) => layer.map((row) => row.map(describe))),
+    null,
+    2,
+  ) + "\n",
 );
 for (const [i, layer] of layers.entries())
-  await Bun.write(`layout/layer-${i}.svg`, layerSvg(layer, `Layer ${i}`));
+  writeFileSync(`layout/layer-${i}.svg`, layerSvg(layer, `Layer ${i}`));
 console.log(`Wrote ${layerCount} layers to layout/`);

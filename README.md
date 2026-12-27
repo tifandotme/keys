@@ -25,7 +25,6 @@ Grey keys are unassigned, `▽` uses the layer below, and blue text is what a ke
 Plug in the Corne over USB, then run:
 
 ```sh
-mise install
-bun install
-mise run dump
+vp install
+vp run dump
 ```

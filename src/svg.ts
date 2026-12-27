@@ -1,4 +1,4 @@
-import { label } from "./keycodes";
+import { label } from "./keycodes.ts";
 
 const SIZE = 56;
 const GAP = 4;
@@ -20,7 +20,9 @@ export function layerSvg(layer: number[][], title: string): string {
       `<text x="${x + SIZE / 2}" y="${y + (hold ? 30 : 35)}" font-size="${size}">${escape(tap)}</text>`,
     );
     if (hold)
-      keys.push(`<text x="${x + SIZE / 2}" y="${y + 48}" font-size="11" fill="#0969da">${escape(hold)}</text>`);
+      keys.push(
+        `<text x="${x + SIZE / 2}" y="${y + 48}" font-size="11" fill="#0969da">${escape(hold)}</text>`,
+      );
   };
   const step = SIZE + GAP;
   const left = 12;

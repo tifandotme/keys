@@ -1,5 +1,5 @@
-import { expect, test } from "bun:test";
-import { label } from "./keycodes";
+import { expect, test } from "vite-plus/test";
+import { label } from "./keycodes.ts";
 
 test("decodes each kind of QMK keycode", () => {
   expect(label(0x0014)).toEqual({ tap: "Q" });

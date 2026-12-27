@@ -16,12 +16,11 @@ add(0xc1, "Mission Launchpad");
 add(0xe0, "⌃ ⇧ ⌥ ⌘ ⌃ ⇧ ⌥ ⌘");
 
 const shifted: Record<string, string> = Object.fromEntries(
-  [..."`1234567890-=[]\\;',./"].map((key, i) => [key, '~!@#$%^&*()_+{}|:"<>?'[i]!]),
+  "`1234567890-=[]\\;',./".split("").map((key, i) => [key, '~!@#$%^&*()_+{}|:"<>?'[i]!]),
 );
 
 // Bit 0x10 marks the right-hand modifier, which is labelled like the left one.
-const mods = (bits: number) =>
-  ["⌃", "⇧", "⌥", "⌘"].filter((_, i) => bits & (1 << i)).join("");
+const mods = (bits: number) => ["⌃", "⇧", "⌥", "⌘"].filter((_, i) => bits & (1 << i)).join("");
 
 const hex = (code: number) => code.toString(16).padStart(4, "0");
 
