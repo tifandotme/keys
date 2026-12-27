@@ -1,0 +1,18 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "dependencies": {
+        "node-hid": "3.5.0",
+      },
+    },
+  },
+  "packages": {
+    "node-addon-api": ["node-addon-api@8.9.2", "", {}, "sha512-VijLXbi3UACN69I0JVXJsX4tjACjNoQDgv2gTF6sx2wWEi8tkSg2eX8p5gSIFi8z2+DL3oHmY6OyKce38SDolg=="],
+
+    "node-hid": ["node-hid@3.5.0", "", { "dependencies": { "node-addon-api": "^8.9.0", "pkg-prebuilds": "^1.1.0" }, "hasInstallScript": true, "bin": { "hid-showdevices": "src/show-devices.js" } }, "sha512-LUSXYpCX+FTm5RiNRpMT5ZV76cewjbda2zx+KL9zZ15FRLXaxl+R/S7VJjucnQJk8fNhgkb0XjTzKD1jOfgjtw=="],
+
+    "pkg-prebuilds": ["pkg-prebuilds@1.1.0", "", { "bin": { "pkg-prebuilds-copy": "bin/copy.mjs", "pkg-prebuilds-verify": "bin/verify.mjs" } }, "sha512-jyai+KTQ2OwbN6iRYw88XbYOMgtpoSYJpjYebx7d9ihqz3txNi3ucsBt3va0iVWe6svSlaqpijMHFF/eJCMZzg=="],
+  }
+}
