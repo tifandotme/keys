@@ -34,3 +34,7 @@ Plug in the Corne over USB, then run:
 vp install
 vp run dump
 ```
+
+## License
+
+[MIT](LICENSE)
